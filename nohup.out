@@ -1,0 +1,74 @@
+
+ \u2502  Material for MkDocs reaches end of life on May 5, 2027.
+ \u2502  Critical fixes and security updates continue until that date.
+ \u2502
+ \u2502  Zensical is its maintained successor, built by the same team.
+ \u2502  Try it alongside MkDocs with your existing mkdocs.yml:
+ \u2502  https://zensical.org/docs/compatibility/mkdocs/migration/
+
+  To disable this warning, set NO_MKDOCS_2_WARNING=1.
+
+INFO    -  Building documentation...
+INFO    -  Cleaning site directory
+ERROR   -  Error reading page 'guia.md': Document is empty
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\werner\AppData\Local\Programs\Python\Python312\Scripts\mkdocs.exe\__main__.py", line 7, in <module>
+  File "C:\Users\werner\AppData\Local\Programs\Python\Python312\Lib\site-packages\click\core.py", line 1653, in __call__
+    return self.main(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\werner\AppData\Local\Programs\Python\Python312\Lib\site-packages\click\core.py", line 1560, in main
+    rv = self.invoke(ctx)
+         ^^^^^^^^^^^^^^^^
+  File "C:\Users\werner\AppData\Local\Programs\Python\Python312\Lib\site-packages\click\core.py", line 2054, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\werner\AppData\Local\Programs\Python\Python312\Lib\site-packages\click\core.py", line 1414, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\werner\AppData\Local\Programs\Python\Python312\Lib\site-packages\click\core.py", line 911, in invoke
+    return callback(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\werner\AppData\Local\Programs\Python\Python312\Lib\site-packages\mkdocs\__main__.py", line 272, in serve_command
+    serve.serve(**kwargs)
+  File "C:\Users\werner\AppData\Local\Programs\Python\Python312\Lib\site-packages\mkdocs\commands\serve.py", line 85, in serve
+    builder(config)
+  File "C:\Users\werner\AppData\Local\Programs\Python\Python312\Lib\site-packages\mkdocs\commands\serve.py", line 67, in builder
+    build(config, serve_url=None if is_clean else serve_url, dirty=is_dirty)
+  File "C:\Users\werner\AppData\Local\Programs\Python\Python312\Lib\site-packages\mkdocs\commands\build.py", line 310, in build
+    _populate_page(file.page, config, files, dirty)
+  File "C:\Users\werner\AppData\Local\Programs\Python\Python312\Lib\site-packages\mkdocs\commands\build.py", line 171, in _populate_page
+    page.content = config.plugins.on_page_content(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\werner\AppData\Local\Programs\Python\Python312\Lib\site-packages\mkdocs\plugins.py", line 638, in on_page_content
+    return self.run_event('page_content', html, page=page, config=config, files=files)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\werner\AppData\Local\Programs\Python\Python312\Lib\site-packages\mkdocs\plugins.py", line 566, in run_event
+    result = method(item, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\werner\AppData\Local\Programs\Python\Python312\Lib\site-packages\mkdocs_video\plugin.py", line 28, in on_page_content
+    content = lxml.html.fromstring(html)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\werner\AppData\Local\Programs\Python\Python312\Lib\site-packages\lxml\html\__init__.py", line 854, in fromstring
+    doc = document_fromstring(html, parser=parser, base_url=base_url, **kw)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\werner\AppData\Local\Programs\Python\Python312\Lib\site-packages\lxml\html\__init__.py", line 742, in document_fromstring
+    raise etree.ParserError(
+lxml.etree.ParserError: Document is empty
+
+ \u2502  Material for MkDocs reaches end of life on May 5, 2027.
+ \u2502  Critical fixes and security updates continue until that date.
+ \u2502
+ \u2502  Zensical is its maintained successor, built by the same team.
+ \u2502  Try it alongside MkDocs with your existing mkdocs.yml:
+ \u2502  https://zensical.org/docs/compatibility/mkdocs/migration/
+
+  To disable this warning, set NO_MKDOCS_2_WARNING=1.
+
+INFO    -  Building documentation...
+INFO    -  Cleaning site directory
+INFO    -  Documentation built in 0.47 seconds
+INFO    -  [18:52:03] Watching paths for changes: 'docs', 'mkdocs.yml'
+INFO    -  [18:52:03] Serving on http://127.0.0.1:7000/
+INFO    -  Shutting down...

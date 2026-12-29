@@ -1,61 +1,91 @@
 site_name: Infonato
-site_description: Documentação do Infonato
-site_url: https://mydomain.org/mysite
+site_description: Documentação Técnica
+site_author: Werner Martins
+copyright: Infonato
+
 theme:
   name: material
-  theme:
-  palette: 
-
-    # Palette toggle for light mode
-    - scheme: slate
-      toggle:
-        icon: material/brightness-7 
-        name: Mudar para Modo Claro
-
-    # Palette toggle for dark mode
-    - scheme: default
-      toggle:
-        icon: material/brightness-4
-        name: Mudar para Modo Escuro
+  language: pt-BR
+  favicon: favicon.ico
+  logo: favicon.png
 
   features:
-    - navigation.instant
-    - navigation.instant.progress
-    - navigation.instant.preview
-    - navigation.tracking
     - navigation.tabs
     - navigation.tabs.sticky
+    - navigation.top
+    - navigation.instant
+    - navigation.instant.progress
+    - navigation.tracking
     - navigation.sections
     - navigation.expand
-    - toc.follow
-    - toc.integrate
-    - navigation.top
+    - navigation.indexes
+    - navigation.path
+    - navigation.footer
     - search.suggest
     - search.highlight
     - search.share
+    - header.autohide
+    - announce.dismiss
+    - toc.follow
     - content.code.copy
     - content.code.select
     - content.code.annotate
+    - content.tooltips
+    - content.tabs.link
+  palette:
+    scheme: slate
+    primary: light blue
+    accent: light blue
 
 plugins:
-  - search
+  - search:
+      lang: pt
   - tags
+  - glightbox
 
 markdown_extensions:
-  - pymdownx.highlight:
-      anchor_linenums: true
-      line_spans: __span
-      pygments_lang_class: true
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.arithmatex
+  - pymdownx.betterem
+  - pymdownx.caret
+  - pymdownx.critic
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight
   - pymdownx.inlinehilite
+  - pymdownx.mark
+  - pymdownx.smartsymbols
   - pymdownx.snippets
-  - pymdownx.superfences
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tilde
 
 nav:
-  - Home: index.md
-  - Códigos:
-    - Python: int/coding/python.md
-  - Sobre: 
-    - Sobre: int/about/about.md
-  - Tags: int/tags/tags.md
+  - Início: index.md
+  - "Documentação":
+      - Instalação: instalacao.md
+      - Guia de uso: guia.md
+  - "Infracloud":
+    - "Infraestrutura": infracloud/infraestrutura.md
+    - "Serviços": infracloud/servicos.md
+    - "Segurança": infracloud/seguranca.md
 
-    
+extra:
+  generator: false

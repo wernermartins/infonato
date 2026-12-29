@@ -1,17 +1,28 @@
-# Welcome to MkDocs
+# Bemvindos ao site da Infonato
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+!!! success "Site em elaboração"
+    Vamos começar a projetar um site de suporte e atalhos
 
-## Commands
+    ```python title="Vamos codar" linenums="1"
+    git pull
+    ```
 
-* `mkdocs new [dir-name]` - Create a new project.
-* `mkdocs serve` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
+## Diagrama
 
-## Project layout
+```mermaid
+sequenceDiagram
+  Werner->>Luciana: Hi
+  Werner-->>Luciana: Reply
+```
 
-    mkdocs.yml    # The configuration file.
-    docs/
-        index.md  # The documentation homepage.
-        ...       # Other markdown pages, images and other files.
+## Testando Imagem
+
+![DCCM](img/shoopy.jpg){width="100" height="70"}
+
+## Vídeos
+
+<video controls width="100%"
+  controlslist="nodownload noplaybackrate"
+  disablepictureinpicture>
+  <source src="video/avengers.mp4" type="video/mp4">
+</video>
